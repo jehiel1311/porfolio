@@ -1,0 +1,807 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Perfil profesional de Jehiel 'Yeyo' Lago: marketing, data analytics, operaciones de póker online y producción audiovisual." />
+  <meta name="theme-color" content="#0b0f19" />
+
+  <!-- Open Graph (para cuando compartís el link) -->
+  <meta property="og:title" content="Jehiel 'Yeyo' Lago — Marketing, Data & Operaciones" />
+  <meta property="og:description" content="Perfil resolutivo y multidisciplinario: marketing, análisis de datos, póker online y producción audiovisual." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/og-cover.jpg" />
+
+  <title>Jehiel “Yeyo” Lago — Portfolio</title>
+
+  <!-- Fuente moderna (sin dependencias raras) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      /* Paleta moderna (dark + acentos en gradient) */
+      --bg: #0b0f19;
+      --bg2:#0f1629;
+      --card: rgba(255,255,255,.06);
+      --card2: rgba(255,255,255,.08);
+      --text: rgba(255,255,255,.88);
+      --muted: rgba(255,255,255,.62);
+      --muted2: rgba(255,255,255,.48);
+      --line: rgba(255,255,255,.12);
+
+      --a1:#7c3aed; /* violeta */
+      --a2:#22c55e; /* verde */
+      --a3:#06b6d4; /* cian */
+      --a4:#f59e0b; /* ámbar */
+      --shadow: 0 18px 60px rgba(0,0,0,.45);
+
+      --radius: 18px;
+      --radius2: 24px;
+      --max: 1120px;
+    }
+
+    *{ box-sizing:border-box; }
+    html,body{ height:100%; }
+    body{
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background:
+        radial-gradient(1200px 800px at 15% -10%, rgba(124,58,237,.35), transparent 60%),
+        radial-gradient(1000px 700px at 90% 0%, rgba(6,182,212,.25), transparent 55%),
+        radial-gradient(900px 700px at 70% 115%, rgba(34,197,94,.18), transparent 55%),
+        linear-gradient(180deg, var(--bg), var(--bg2));
+      color: var(--text);
+      line-height: 1.55;
+      overflow-x:hidden;
+    }
+
+    a{ color: inherit; text-decoration: none; }
+    a:hover{ opacity:.92; }
+    .wrap{ max-width: var(--max); margin: 0 auto; padding: 0 22px; }
+    .topbar{
+      position: sticky; top:0; z-index: 30;
+      backdrop-filter: blur(14px);
+      background: rgba(11,15,25,.55);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav{
+      display:flex; align-items:center; justify-content:space-between;
+      padding: 14px 0;
+      gap: 14px;
+    }
+    .brand{
+      display:flex; align-items:center; gap: 10px;
+      font-weight: 800; letter-spacing: .2px;
+    }
+    .dot{
+      width: 12px; height: 12px; border-radius: 999px;
+      background: linear-gradient(135deg, var(--a1), var(--a3));
+      box-shadow: 0 0 0 6px rgba(124,58,237,.12);
+    }
+    .links{
+      display:flex; gap: 12px; flex-wrap:wrap; justify-content:flex-end;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .chiplink{
+      padding: 8px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.04);
+    }
+    .chiplink:hover{ background: rgba(255,255,255,.07); color: var(--text); }
+
+    /* Hero */
+    .hero{
+      padding: 42px 0 18px;
+    }
+    .heroGrid{
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+    @media (max-width: 920px){
+      .heroGrid{ grid-template-columns: 1fr; }
+    }
+    .card{
+      border-radius: var(--radius2);
+      background: linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.05));
+      border: 1px solid rgba(255,255,255,.12);
+      box-shadow: var(--shadow);
+    }
+    .heroMain{
+      padding: 26px;
+      position: relative;
+      overflow:hidden;
+    }
+    .heroMain::before{
+      content:"";
+      position:absolute; inset:-2px;
+      background:
+        radial-gradient(800px 260px at 10% 0%, rgba(124,58,237,.32), transparent 62%),
+        radial-gradient(700px 260px at 80% 20%, rgba(6,182,212,.22), transparent 60%),
+        radial-gradient(600px 260px at 70% 120%, rgba(34,197,94,.18), transparent 60%);
+      pointer-events:none;
+      opacity:.9;
+    }
+    .heroMain > *{ position: relative; }
+    .kicker{
+      display:inline-flex; align-items:center; gap: 10px;
+      color: var(--muted);
+      font-size: 13px;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+    .pill{
+      font-size: 12px; letter-spacing: .06em;
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.14);
+      background: rgba(0,0,0,.18);
+    }
+    h1{
+      margin: 12px 0 10px;
+      font-size: clamp(28px, 4vw, 44px);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+    .lead{
+      color: var(--muted);
+      font-size: 16px;
+      margin: 0 0 16px;
+      max-width: 62ch;
+    }
+    .ctaRow{
+      display:flex;
+      gap: 10px;
+      flex-wrap:wrap;
+      margin-top: 12px;
+    }
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      gap: 10px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      border: 1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.05);
+      color: var(--text);
+      font-weight: 600;
+      font-size: 14px;
+      cursor:pointer;
+      user-select:none;
+    }
+    .btn:hover{ background: rgba(255,255,255,.08); }
+    .btnPrimary{
+      border: 0;
+      background: linear-gradient(135deg, var(--a1), var(--a3));
+      box-shadow: 0 10px 35px rgba(124,58,237,.24);
+    }
+    .btnPrimary:hover{ filter: brightness(1.05); }
+
+    .heroSide{
+      padding: 18px;
+      display:flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .mini{
+      padding: 16px;
+      border-radius: var(--radius);
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.05);
+    }
+    .mini h3{ margin:0 0 6px; font-size: 14px; color: var(--muted); font-weight: 600; }
+    .mini p{ margin:0; color: var(--text); font-weight: 600; }
+    .badges{
+      display:flex; gap: 8px; flex-wrap:wrap; margin-top: 10px;
+    }
+    .badge{
+      font-size: 12px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.04);
+      color: var(--muted);
+    }
+
+    /* Sections */
+    section{ padding: 26px 0; }
+    .sectionTitle{
+      display:flex; align-items:flex-end; justify-content:space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    h2{
+      margin:0;
+      font-size: 18px;
+      letter-spacing: -0.01em;
+    }
+    .hint{ color: var(--muted2); font-size: 13px; }
+    .grid2{ display:grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    @media (max-width: 920px){ .grid2{ grid-template-columns: 1fr; } }
+
+    .textCard{
+      padding: 18px;
+      border-radius: var(--radius2);
+      background: rgba(255,255,255,.05);
+      border: 1px solid rgba(255,255,255,.12);
+    }
+    .textCard p{ margin: 0 0 10px; color: var(--muted); }
+    .textCard p strong{ color: var(--text); }
+
+    .timeline{
+      display:flex; flex-direction:column; gap: 12px;
+    }
+    .item{
+      padding: 16px;
+      border-radius: var(--radius2);
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.05);
+    }
+    .itemTop{
+      display:flex; align-items:flex-start; justify-content:space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .role{ font-weight: 800; }
+    .meta{ color: var(--muted2); font-size: 13px; }
+    ul{ margin: 8px 0 0 18px; color: var(--muted); }
+    li{ margin: 6px 0; }
+
+    /* Projects */
+    .projects{
+      display:grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 14px;
+    }
+    .pCard{
+      grid-column: span 6;
+      overflow:hidden;
+      border-radius: var(--radius2);
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.05);
+      box-shadow: var(--shadow);
+    }
+    @media (max-width: 920px){ .pCard{ grid-column: span 12; } }
+    .pMedia{
+      height: 170px;
+      position: relative;
+      overflow:hidden;
+      background: linear-gradient(135deg, rgba(124,58,237,.25), rgba(6,182,212,.20), rgba(34,197,94,.15));
+      border-bottom: 1px solid rgba(255,255,255,.10);
+    }
+    .pMedia img{
+      width: 100%; height: 100%;
+      object-fit: cover;
+      display:block;
+      opacity: .92;
+    }
+    .pBody{ padding: 16px; }
+    .pBody h3{ margin: 0 0 6px; font-size: 16px; }
+    .pBody p{ margin: 0 0 10px; color: var(--muted); }
+    .tags{ display:flex; flex-wrap:wrap; gap: 8px; }
+    .tag{
+      font-size: 12px;
+      padding: 5px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(0,0,0,.12);
+      color: var(--muted);
+    }
+
+    /* Skills */
+    .skills{
+      display:grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 14px;
+    }
+    .sCard{
+      grid-column: span 4;
+      padding: 16px;
+      border-radius: var(--radius2);
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.05);
+    }
+    @media (max-width: 920px){ .sCard{ grid-column: span 12; } }
+    .sCard h3{ margin: 0 0 8px; font-size: 14px; color: var(--text); }
+    .sList{ display:flex; flex-wrap:wrap; gap: 8px; }
+    .sPill{
+      font-size: 12px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.12);
+      color: var(--muted);
+    }
+
+    /* Footer */
+    footer{
+      padding: 28px 0 40px;
+      color: var(--muted2);
+      border-top: 1px solid var(--line);
+      margin-top: 10px;
+    }
+    .footRow{
+      display:flex; align-items:center; justify-content:space-between;
+      gap: 12px; flex-wrap:wrap;
+    }
+    .small{ font-size: 13px; }
+    .sep{ opacity:.35; padding: 0 6px; }
+    .mono{ font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+
+    /* Utilities */
+    .sr{ position:absolute; left:-9999px; top:auto; width:1px; height:1px; overflow:hidden; }
+  </style>
+</head>
+
+<body>
+  <!-- Topbar -->
+  <div class="topbar">
+    <div class="wrap">
+      <div class="nav">
+        <div class="brand">
+          <span class="dot" aria-hidden="true"></span>
+          <span>Yeyo Lago</span>
+          <span class="pill">Marketing · Data · Operaciones</span>
+        </div>
+
+        <div class="links">
+          <a class="chiplink" href="#perfil">Perfil</a>
+          <a class="chiplink" href="#experiencia">Experiencia</a>
+          <a class="chiplink" href="#proyectos">Proyectos</a>
+          <a class="chiplink" href="#skills">Skills</a>
+          <a class="chiplink" href="#contacto">Contacto</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="wrap">
+      <div class="heroGrid">
+        <div class="card heroMain">
+          <div class="kicker">
+            <span class="pill">Rosario, Santa Fe (AR)</span>
+            <span>·</span>
+            <span class="pill">Perfil resolutivo</span>
+          </div>
+
+          <h1>Jehiel “Yeyo” Lago</h1>
+          <p class="lead">
+            Soy un perfil <strong>multidisciplinario</strong> que conecta <strong>operación</strong>, <strong>marketing</strong>,
+            <strong>análisis de datos</strong> y <strong>producción audiovisual</strong>. Me especializo en transformar pedidos difusos
+            en procesos claros, decisiones medibles y ejecuciones concretas.
+          </p>
+
+          <div class="badges" aria-label="Enfoques clave">
+            <span class="badge">Optimización de procesos</span>
+            <span class="badge">Power BI / Excel</span>
+            <span class="badge">Operación de póker online</span>
+            <span class="badge">Contenido y campañas</span>
+            <span class="badge">Integraciones / automatización</span>
+          </div>
+
+          <div class="ctaRow">
+            <!-- Reemplazá los links cuando quieras -->
+            <a class="btn btnPrimary" href="#contacto" title="Contacto">Contactarme</a>
+            <a class="btn" href="#proyectos" title="Ver proyectos">Ver proyectos</a>
+            <a class="btn" href="#" id="btnCV" title="Descargar CV (placeholder)">Descargar CV</a>
+          </div>
+        </div>
+
+        <aside class="card heroSide">
+          <div class="mini">
+            <h3>Rol actual (resumen)</h3>
+            <p>Marketing + Operaciones + Data</p>
+            <div class="badges">
+              <span class="badge">City Center Rosario</span>
+              <span class="badge">CAP Online / entorno póker</span>
+            </div>
+          </div>
+
+          <div class="mini">
+            <h3>Lo que más aporto</h3>
+            <p>Orden, velocidad y criterio para ejecutar</p>
+            <div class="badges">
+              <span class="badge">Análisis → Acción</span>
+              <span class="badge">Comunicación clara</span>
+              <span class="badge">Mejora continua</span>
+            </div>
+          </div>
+
+          <div class="mini">
+            <h3>Stack favorito</h3>
+            <div class="badges">
+              <span class="badge">Power BI</span>
+              <span class="badge">Excel</span>
+              <span class="badge">SQL (en desarrollo)</span>
+              <span class="badge">Adobe</span>
+              <span class="badge">Automatización vía APIs</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </header>
+
+  <!-- Perfil -->
+  <section id="perfil">
+    <div class="wrap">
+      <div class="sectionTitle">
+        <h2>Perfil</h2>
+        <div class="hint">Propuesta de valor + enfoque resolutivo</div>
+      </div>
+
+      <div class="grid2">
+        <div class="textCard">
+          <p>
+            <strong>Soy resolutivo porque:</strong> convierto problemas operativos en flujos simples,
+            armo tableros para que se vea “qué pasa” en segundos y trabajo la comunicación para que
+            el equipo ejecute sin vueltas.
+          </p>
+          <p>
+            Me muevo cómodo entre <strong>operación</strong> (procesos, reglas, control, seguimiento),
+            <strong>marketing</strong> (campañas, contenidos, propuestas) y <strong>data</strong> (KPIs,
+            segmentación, reporting).
+          </p>
+          <p>
+            Además, tengo un fuerte costado creativo: <strong>producción audiovisual</strong> y
+            <strong>música</strong>, lo que me ayuda a contar historias con estética y dirección.
+          </p>
+        </div>
+
+        <div class="textCard">
+          <p><strong>Lo que suelo liderar / destrabar:</strong></p>
+          <ul>
+            <li>Dashboards de performance (rake, actividad, comportamiento, crecimiento, fraude).</li>
+            <li>Procesos y automatizaciones (integraciones, APIs, mejoras de recuperación de datos).</li>
+            <li>Comunicación operativa (mensajes claros, mails formales, documentación).</li>
+            <li>Acciones de marketing y contenidos para redes, presentaciones y campañas.</li>
+            <li>Diseño/branding para piezas, torneos, presentaciones y assets digitales.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experiencia -->
+  <section id="experiencia">
+    <div class="wrap">
+      <div class="sectionTitle">
+        <h2>Experiencia</h2>
+        <div class="hint">Resumen orientado a impacto</div>
+      </div>
+
+      <div class="timeline">
+        <article class="item">
+          <div class="itemTop">
+            <div>
+              <div class="role">Operación & Marketing — Entorno Póker Online</div>
+              <div class="meta">Argentina · Gestión operativa, crecimiento, control y comunicación</div>
+            </div>
+            <div class="meta mono">2019–Actualidad</div>
+          </div>
+          <ul>
+            <li>Gestión de operación: seguimiento de grillas, reglas, incentivos, coordinación y resolución de incidentes.</li>
+            <li>Control y detección: análisis de patrones irregulares (pasaje de fichas, dispositivos compartidos, etc.).</li>
+            <li>Reporting: tableros y métricas para decisiones (KPIs, segmentación, rendimiento por producto/segmento).</li>
+            <li>Documentación y comunicación formal con equipos internos y stakeholders.</li>
+          </ul>
+        </article>
+
+        <article class="item">
+          <div class="itemTop">
+            <div>
+              <div class="role">Analista de Marketing — City Center Rosario</div>
+              <div class="meta">Campañas, contenidos, presentaciones y soporte analítico</div>
+            </div>
+            <div class="meta mono">Actualidad</div>
+          </div>
+          <ul>
+            <li>Desarrollo de contenidos y piezas para campañas (enfoque visual + performance).</li>
+            <li>Uso de datos para justificar acciones, priorizar esfuerzos y mejorar resultados.</li>
+            <li>Presentaciones ejecutivas: claridad, estructura y narrativa.</li>
+          </ul>
+        </article>
+
+        <article class="item">
+          <div class="itemTop">
+            <div>
+              <div class="role">Productor Audiovisual — 45_set</div>
+              <div class="meta">Producción, edición y piezas para redes</div>
+            </div>
+            <div class="meta mono">Actualidad</div>
+          </div>
+          <ul>
+            <li>Edición y producción audiovisual orientada a social media (ritmo, ganchos, estética coherente).</li>
+            <li>Diseño de identidad visual y assets para proyectos (covers, thumbnails, overlays, branding).</li>
+          </ul>
+        </article>
+
+        <article class="item">
+          <div class="itemTop">
+            <div>
+              <div class="role">Gestión de Proyectos — Rosario Músicos</div>
+              <div class="meta">Organización, coordinación y comunicación</div>
+            </div>
+            <div class="meta mono">Experiencia</div>
+          </div>
+          <ul>
+            <li>Planificación, seguimiento y ejecución con foco en orden y resultados.</li>
+            <li>Comunicación y coordinación entre perfiles creativos y operativos.</li>
+          </ul>
+        </article>
+
+        <article class="item">
+          <div class="itemTop">
+            <div>
+              <div class="role">Formación — Lic. en Comunicación Social (UNR)</div>
+              <div class="meta">Base sólida en narrativa, comunicación, análisis y producción</div>
+            </div>
+            <div class="meta mono">Universidad</div>
+          </div>
+          <ul>
+            <li>Enfoque práctico: comunicar, ordenar, entender audiencias y ejecutar con criterio.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Proyectos -->
+  <section id="proyectos">
+    <div class="wrap">
+      <div class="sectionTitle">
+        <h2>Proyectos destacados</h2>
+        <div class="hint">Con placeholders de imágenes para reemplazar</div>
+      </div>
+
+      <div class="projects">
+        <article class="pCard">
+          <div class="pMedia">
+            <img src="assets/img/project-poker.jpg" alt="Proyecto Póker (placeholder)" onerror="this.remove();">
+          </div>
+          <div class="pBody">
+            <h3>Operación & control en póker online</h3>
+            <p>
+              Procesos, seguimiento, control de irregularidades y comunicación operativa.
+              Enfoque en orden, trazabilidad y decisiones rápidas.
+            </p>
+            <div class="tags">
+              <span class="tag">Operaciones</span>
+              <span class="tag">Compliance</span>
+              <span class="tag">Fraude / patrones</span>
+              <span class="tag">Comunicación</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="pCard">
+          <div class="pMedia">
+            <img src="assets/img/project-data.jpg" alt="Proyecto Data (placeholder)" onerror="this.remove();">
+          </div>
+          <div class="pBody">
+            <h3>Dashboards & reporting (Power BI / Excel)</h3>
+            <p>
+              Tableros para monitoreo de performance, segmentación y KPIs. Visuales limpios,
+              medidas claras y foco en decisión.
+            </p>
+            <div class="tags">
+              <span class="tag">Power BI</span>
+              <span class="tag">Excel</span>
+              <span class="tag">KPIs</span>
+              <span class="tag">Data storytelling</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="pCard">
+          <div class="pMedia">
+            <img src="assets/img/project-audiovisual.jpg" alt="Proyecto Audiovisual (placeholder)" onerror="this.remove();">
+          </div>
+          <div class="pBody">
+            <h3>Producción audiovisual para redes</h3>
+            <p>
+              Edición y piezas para campañas, eventos y proyectos musicales. Identidad visual consistente
+              y piezas listas para performance.
+            </p>
+            <div class="tags">
+              <span class="tag">Edición</span>
+              <span class="tag">Branding</span>
+              <span class="tag">Social</span>
+              <span class="tag">Adobe</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="pCard">
+          <div class="pMedia">
+            <img src="assets/img/project-music.jpg" alt="Proyecto Música (placeholder)" onerror="this.remove();">
+          </div>
+          <div class="pBody">
+            <h3>Música & proyectos creativos</h3>
+            <p>
+              Composición, producción y dirección de identidad para lanzamientos y contenido.
+              (Incluye tu proyecto “La Jam Batida” y desarrollos propios).
+            </p>
+            <div class="tags">
+              <span class="tag">Composición</span>
+              <span class="tag">Producción</span>
+              <span class="tag">Identidad visual</span>
+              <span class="tag">YouTube / Spotify</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <div class="wrap">
+      <div class="sectionTitle">
+        <h2>Skills & herramientas</h2>
+        <div class="hint">Lo que ya venís usando + lo que estás potenciando</div>
+      </div>
+
+      <div class="skills">
+        <div class="sCard">
+          <h3>Data & análisis</h3>
+          <div class="sList">
+            <span class="sPill">Power BI</span>
+            <span class="sPill">Excel avanzado</span>
+            <span class="sPill">Modelado</span>
+            <span class="sPill">KPIs</span>
+            <span class="sPill">DAX / medidas</span>
+            <span class="sPill">SQL (en progreso)</span>
+          </div>
+        </div>
+
+        <div class="sCard">
+          <h3>Operaciones</h3>
+          <div class="sList">
+            <span class="sPill">Procesos</span>
+            <span class="sPill">Trazabilidad</span>
+            <span class="sPill">Control</span>
+            <span class="sPill">Mejora continua</span>
+            <span class="sPill">Gestión de incidentes</span>
+            <span class="sPill">Documentación</span>
+          </div>
+        </div>
+
+        <div class="sCard">
+          <h3>Marketing & comunicación</h3>
+          <div class="sList">
+            <span class="sPill">Campañas</span>
+            <span class="sPill">Contenido</span>
+            <span class="sPill">Presentaciones</span>
+            <span class="sPill">Copy claro</span>
+            <span class="sPill">Storytelling</span>
+            <span class="sPill">Redes</span>
+          </div>
+        </div>
+
+        <div class="sCard">
+          <h3>Creatividad & audiovisual</h3>
+          <div class="sList">
+            <span class="sPill">Edición de video</span>
+            <span class="sPill">Diseño</span>
+            <span class="sPill">Branding</span>
+            <span class="sPill">Adobe</span>
+            <span class="sPill">Piezas para RRSS</span>
+            <span class="sPill">Dirección estética</span>
+          </div>
+        </div>
+
+        <div class="sCard">
+          <h3>Automatización / tech</h3>
+          <div class="sList">
+            <span class="sPill">APIs</span>
+            <span class="sPill">Integraciones</span>
+            <span class="sPill">Kafka (experiencia)</span>
+            <span class="sPill">Buenas prácticas</span>
+            <span class="sPill">Procesos data</span>
+          </div>
+        </div>
+
+        <div class="sCard">
+          <h3>Soft skills</h3>
+          <div class="sList">
+            <span class="sPill">Resolución</span>
+            <span class="sPill">Criterio</span>
+            <span class="sPill">Priorización</span>
+            <span class="sPill">Autonomía</span>
+            <span class="sPill">Comunicación</span>
+            <span class="sPill">Velocidad + orden</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto">
+    <div class="wrap">
+      <div class="sectionTitle">
+        <h2>Contacto</h2>
+        <div class="hint">Reemplazá los links por los tuyos</div>
+      </div>
+
+      <div class="grid2">
+        <div class="textCard">
+          <p><strong>Si querés contactarme:</strong></p>
+          <ul>
+            <li>Email: <span class="mono">tuemail@ejemplo.com</span></li>
+            <li>LinkedIn: <span class="mono">https://linkedin.com/in/tuusuario</span></li>
+            <li>GitHub: <span class="mono">https://github.com/tuusuario</span></li>
+            <li>Portfolio / YouTube: <span class="mono">https://youtube.com/@tucanal</span></li>
+          </ul>
+          <p style="margin-top:10px;">
+            También puedo compartir CV en PDF y algunos casos de uso (dashboards, piezas audiovisuales, presentaciones).
+          </p>
+        </div>
+
+        <div class="textCard">
+          <p><strong>Mensaje rápido:</strong></p>
+          <p class="hint">Este botón abre tu mail con un texto base (configurable).</p>
+          <div class="ctaRow">
+            <a class="btn btnPrimary" id="mailtoBtn" href="#">Enviar mail</a>
+            <a class="btn" href="#perfil">Volver arriba</a>
+          </div>
+          <p class="hint" style="margin-top:10px;">
+            Tip: subí tus mejores capturas como imágenes de proyectos y reemplazá los placeholders de <span class="mono">assets/img/</span>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="footRow">
+        <div class="small">
+          © <span id="year"></span> Jehiel “Yeyo” Lago · <span class="sep">|</span> Hecho para GitHub Pages
+        </div>
+        <div class="small">
+          <span class="mono">v1</span> · <span class="hint">Actualizable por secciones</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Año automático
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Botón CV (placeholder)
+    document.getElementById("btnCV").addEventListener("click", (e) => {
+      e.preventDefault();
+      alert("Todavía no hay un CV cargado. Subí tu PDF como 'assets/CV-Jehiel-Lago.pdf' y cambiamos este link.");
+    });
+
+    // Mailto (configurable)
+    const EMAIL = "tuemail@ejemplo.com"; // <-- cambiá acá
+    const SUBJECT = encodeURIComponent("Contacto desde tu portfolio");
+    const BODY = encodeURIComponent(
+      "Hola Yeyo,\n\nTe escribo por tu perfil. Me gustaría coordinar una charla.\n\nSaludos."
+    );
+    document.getElementById("mailtoBtn").href = `mailto:${EMAIL}?subject=${SUBJECT}&body=${BODY}`;
+
+    // Smooth scroll simple (navegación)
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener("click", (e) => {
+        const href = a.getAttribute("href");
+        if (!href || href === "#") return;
+        const el = document.querySelector(href);
+        if (!el) return;
+        e.preventDefault();
+        el.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+  </script>
+</body>
+</html>
